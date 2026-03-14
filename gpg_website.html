@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Government Polytechnic Gondia</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css"/>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#f4f6f9;color:#333}
+
+header{
+background:linear-gradient(120deg,#004e92,#000428);
+color:white;
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav a{color:white;margin-left:18px;text-decoration:none;font-weight:500}
+nav a:hover{color:#ffb347}
+
+/* SLIDER */
+.slider{position:relative;height:80vh;overflow:hidden}
+.slide{position:absolute;width:100%;height:100%;background-size:cover;background-position:center;opacity:0;transition:opacity 1s}
+.slide.active{opacity:1}
+
+.slide-text{
+position:absolute;
+bottom:120px;
+left:50px;
+color:white;
+background:rgba(0,0,0,0.5);
+padding:20px 30px;
+border-radius:10px;
+font-size:30px;
+}
+
+section{padding:70px 8%}
+
+/* NOTICE BOARD */
+.notice{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 6px 15px rgba(0,0,0,0.1);
+}
+
+.notice ul{margin-top:15px}
+.notice li{margin:8px 0}
+
+/* EVENTS */
+.events{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;margin-top:25px}
+.event{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 6px 15px rgba(0,0,0,0.1);
+}
+
+/* FACULTY */
+.faculty{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px;margin-top:30px}
+.faculty-card{
+background:white;
+padding:20px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 6px 15px rgba(0,0,0,0.1);
+}
+
+.faculty-card img{
+width:120px;
+height:120px;
+border-radius:50%;
+object-fit:cover;
+margin-bottom:10px;
+}
+
+/* NEWS */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;margin-top:25px}
+.news{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 6px 15px rgba(0,0,0,0.1);
+}
+
+/* RESULT */
+.result-box{
+max-width:400px;
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 6px 15px rgba(0,0,0,0.1);
+}
+
+input,select{
+width:100%;
+padding:10px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:6px;
+}
+
+button{
+background:#ff7a18;
+color:white;
+padding:10px 20px;
+border:none;
+border-radius:20px;
+cursor:pointer;
+}
+
+button:hover{background:#ff5100}
+
+/* GALLERY */
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:15px;margin-top:25px}
+.gallery img{width:100%;height:180px;object-fit:cover;border-radius:10px}
+
+footer{
+background:#000428;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:40px;
+}
+
+@media(max-width:768px){
+header{flex-direction:column}
+nav{margin-top:10px}
+.slide-text{font-size:22px;left:20px;bottom:80px}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>Govt Polytechnic Gondia</h2>
+<nav>
+<a href="#">Home</a>
+<a href="#notice">Notice</a>
+<a href="#events">Events</a>
+<a href="#faculty">Faculty</a>
+<a href="#result">Results</a>
+<a href="#news">News</a>
+<a href="#gallery">Gallery</a>
+</nav>
+</header>
+
+<!-- SLIDER -->
+<div class="slider">
+<div class="slide active" style="background-image:url('https://images.unsplash.com/photo-1523240795612-9a054b0db644')">
+<div class="slide-text">Welcome to Government Polytechnic Gondia</div>
+</div>
+
+<div class="slide" style="background-image:url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b')">
+<div class="slide-text">Quality Technical Education</div>
+</div>
+
+<div class="slide" style="background-image:url('https://images.unsplash.com/photo-1580582932707-520aed937b7b')">
+<div class="slide-text">Build Your Engineering Career</div>
+</div>
+</div>
+
+<!-- NOTICE BOARD -->
+<section id="notice" data-aos="fade-up">
+<h2>College Notice Board</h2>
+<div class="notice">
+<ul>
+<li>📢 Admission open for 2026 diploma courses</li>
+<li>📢 Semester exam timetable released</li>
+<li>📢 Workshop on AI & Robotics next week</li>
+<li>📢 Scholarship form submission deadline 30 June</li>
+</ul>
+</div>
+</section>
+
+<!-- EVENTS -->
+<section id="events" data-aos="fade-up">
+<h2>Upcoming Events</h2>
+<div class="events">
+<div class="event">
+<h3>Technical Fest</h3>
+<p>Date: 12 Aug</p>
+<p>Project competitions and coding contests.</p>
+</div>
+
+<div class="event">
+<h3>Campus Placement Drive</h3>
+<p>Date: 25 Aug</p>
+<p>Top companies visiting for recruitment.</p>
+</div>
+
+<div class="event">
+<h3>Sports Week</h3>
+<p>Date: 10 Sept</p>
+<p>Cricket, football and athletics competitions.</p>
+</div>
+</div>
+</section>
+
+<!-- FACULTY -->
+<section id="faculty" data-aos="fade-up">
+<h2>Our Faculty</h2>
+<div class="faculty">
+
+<div class="faculty-card">
+<img src="https://randomuser.me/api/portraits/men/32.jpg">
+<h3>Prof. R. Sharma</h3>
+<p>Computer Engineering</p>
+</div>
+
+<div class="faculty-card">
+<img src="https://randomuser.me/api/portraits/women/44.jpg">
+<h3>Prof. S. Patil</h3>
+<p>Mechanical Engineering</p>
+</div>
+
+<div class="faculty-card">
+<img src="https://randomuser.me/api/portraits/men/65.jpg">
+<h3>Prof. A. Verma</h3>
+<p>Electrical Engineering</p>
+</div>
+
+</div>
+</section>
+
+<!-- RESULTS -->
+<section id="result" data-aos="fade-up">
+<h2>Student Results</h2>
+<div class="result-box">
+<input type="text" placeholder="Enter Roll Number">
+<select>
+<option>Select Semester</option>
+<option>1st Semester</option>
+<option>2nd Semester</option>
+<option>3rd Semester</option>
+</select>
+<button>View Result</button>
+</div>
+</section>
+
+<!-- NEWS -->
+<section id="news" data-aos="fade-up">
+<h2>News & Updates</h2>
+<div class="news-grid">
+
+<div class="news">
+<h3>New Computer Lab</h3>
+<p>College inaugurated a modern computer laboratory.</p>
+</div>
+
+<div class="news">
+<h3>AI Workshop Completed</h3>
+<p>Students learned machine learning basics.</p>
+</div>
+
+<div class="news">
+<h3>Placement Success</h3>
+<p>Many students selected in top companies.</p>
+</div>
+
+</div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" data-aos="fade-up">
+<h2>Campus Gallery</h2>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1562774053-701939374585">
+<img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b">
+<img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b">
+<img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b">
+</div>
+</section>
+
+<footer>
+<p>© 2026 Government Polytechnic Gondia | Student Project Website</p>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+AOS.init();
+
+let slides=document.querySelectorAll('.slide');
+let index=0;
+function showSlide(){
+slides.forEach(s=>s.classList.remove('active'));
+slides[index].classList.add('active');
+index=(index+1)%slides.length;
+}
+setInterval(showSlide,4000);
+</script>
+
+</body>
+</html>
